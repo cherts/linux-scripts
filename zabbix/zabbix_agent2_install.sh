@@ -17,6 +17,9 @@
 #  - RedHat 7,8,9,10 using /bin/bash
 #  - Ubuntu 18.04,20.04,22.04,24.04 using /bin/bash
 #
+# Generate PSK key:
+# openssl rand -hex 32
+#
 # Run (scenario 1):
 # export ZABBIX_AGENT_SERVER="zabbix.myserver.org"
 # export ZABBIX_AGENT_HOSTMETA="Linux"
@@ -26,10 +29,11 @@
 # wget https://raw.githubusercontent.com/CHERTS/linux-scripts/master/zabbix/zabbix_agent2_install.sh -O ~/zabbix_agent2_install.sh && bash ~/zabbix_agent2_install.sh
 #
 # Run (scenario 2):
-# Create config file zbx_agent2_install.conf
+# Create config file zabbix_agent2_install.conf
 # ZABBIX_AGENT_SERVER="zabbix.myserver.org"
 # ZABBIX_AGENT_HOSTMETA="Linux"
 # ZABBIX_AGENT_PSK_NAME="mypsk"
+# ZABBIX_AGENT_PSK_KEY="Manual_Generated_PSK_Key"
 # Download and run script
 # wget https://raw.githubusercontent.com/CHERTS/linux-scripts/master/zabbix/zabbix_agent2_install.sh -O ~/zabbix_agent2_install.sh && bash ~/zabbix_agent2_install.sh
 
